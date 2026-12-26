@@ -447,7 +447,7 @@ if (window.claude?.use) {
     };
     offer(await dk?.install?.state());
   }, () => {});
-}
+} else if (window !== top) $('mp3').hidden = true; // в чужом окне (портфолио) скачивание блокируется, а сайт открыт отдельно
 
 // ---------- запуск ----------
 const start = data => {
